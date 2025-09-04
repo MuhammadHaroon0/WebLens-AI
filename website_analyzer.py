@@ -15,7 +15,6 @@ import time
 from datetime import datetime
 import logging
 
-# Setup logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
